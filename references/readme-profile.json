@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 206｜Soft-colour Layered Papercraft Vignette: condenses a photo's subject into one small, compact papercraft scene built from layers of cut, stacked and collaged paper — shallow relief with visible paper fibre, cut edges, slight paper thickness and soft shadows — using only a few clear forms and no complex perspective. Colours are light, low-saturation paper tones (pale sky blue, powder blue, off-white, cream, warm grey, misty green, sage, light khaki, pale wood) with one or two accents from the photo such as coral red or brick orange. The scene stays small in wide deliberate whitespace, with a few thin, airy words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-206 or asks for layered papercraft, paper-cut collage or paper-relief miniature scenes from a photo.",
-  "short_description": "柔色纸雕微缩小景：把照片主体做成一层层纸片叠成的浅浮雕小景，柔和纸色，大片留白",
+  "short_description": "浅蓝剪纸景·卡纸浅浮雕·旅行影集封面：把照片主体做成一层层纸片叠成的浅浮雕小景，柔和纸色，大片留白",
   "zh-CN": {
-    "name": "柔色纸雕微缩小景",
+    "name": "浅蓝剪纸景·卡纸浅浮雕·旅行影集封面",
+    "old_name": "柔色纸雕微缩小景",
+    "open": "满屏的实景退进大片米白纸里，缩成带影子的彩纸景。山、海和人物都剪成了片，一层层浮在纸面上。",
+    "points": [
+      {
+        "title": "白花比远岛还厚",
+        "text": "海边白雏菊那张，前景的白花叠得又大又厚，远岛只剪成了薄薄一小片。远近的差距拉得这么开，巴掌大的一块纸片，也显出了整片海的纵深。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "游出圆边的纸小鱼",
+        "text": "戴耳机的海豚那张，波浪和海藻没描墨线，靠切口浅影带出轮廓。圆弧里叠满了海水，外头只松松排着几行字。外头空得够大，圆里叠得再厚也不挤，小鱼还能游出框外。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "写提示词的时候，先定好「卡纸浅浮雕」，把纸纤维、切边和浅投影都写出来，再把景物缩成一小块，四周都空出来。挪去画街角面包店也管用，把雨棚和可颂叠成小景，照样立体。",
+    "trick_prompt": "米白纹理纸底，主体做成小尺度多层卡纸浅浮雕，带纸纤维、清晰切边与浅阴影，低饱和高明度柔和色系，大面积留白，配少量细字体。",
+    "when": "前后层次分明、颜色也清爽的照片：海边小屋、跨海火车，或者草坡上奔跑的朋友。",
     "tagline": "把照片主体做成一层层纸片叠成的浅浮雕小景，用柔和的纸色和大片留白。",
     "look": "主体被概括成一个小体量、集中的纸艺主景：用一层层裁切、堆叠、拼贴的纸片搭成浅浮雕式的立体小景，保留纸张纤维、切边、纸厚和柔和的阴影。造型只留少量清楚的形体，不做复杂透视。颜色是高明度、低饱和的纸色，如浅天蓝、粉雾蓝、米白、奶油白、暖灰、雾绿、鼠尾草绿、浅卡其、淡木色，再挑一两种原图颜色作点睛，如珊瑚红、砖橘红。主体偏小，四周大片留白，配几个纤细疏朗的小字。",
     "traits": [
