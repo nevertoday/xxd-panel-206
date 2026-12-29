@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 206｜Soft-colour Layered Papercraft Vignette
+# XXD Panel 206｜Pale Blue Papercut · Shallow Card Relief · Travel Album Cover
 
 **Builds a photo's subject as a small layered-paper relief scene in soft paper colours.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A full scene recedes into a broad field of warm ivory paper, shrinking into a little paper landscape with shadows. The mountains, sea and people are cut into shapes, floating above the paper in layers.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="White flowers, thicker than the distant island"><br><strong>White flowers, thicker than the distant island</strong><br>In the seaside daisies picture, the white flowers in the foreground are layered into large, thick forms, while the distant island is cut from a single thin piece. With that much distance between near and far, even a palm-sized scrap of paper can suggest the depth of the whole sea.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A little paper fish swimming beyond the round edge"><br><strong>A little paper fish swimming beyond the round edge</strong><br>In the picture of the dolphin wearing headphones, the waves and seaweed have no ink outlines; faint shadows along the cut edges define their shapes. Layers of sea fill the curved shape, while outside it there are just a few loose lines of type. That open space keeps the thick layers inside from feeling crowded, and lets the little fish swim beyond the frame.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you write the prompt, decide on “shallow card relief” first. Describe the paper fibres, cut edges and faint shadows, then shrink the scene to a small area and leave space all around it. It works for a street-corner bakery too: build a little layered scene with an awning and a croissant, and it still feels three-dimensional.
+
+Copy this line:
+
+> Warm ivory textured paper background, subject as a small-scale, multilayered shallow card relief, with paper fibres, crisp cut edges and soft, faint shadows, soft, light colours with low saturation, generous negative space, a few small lines of type.
+
+**When to use it:** Photos with clear foreground and background and fresh, clean colours: a seaside cottage, a train crossing the sea, or friends running on a grassy slope.
+
+**Formerly:** Soft-colour Layered Papercraft Vignette<br>**Keywords:** Layered papercraft · Shallow relief · Soft paper colours · Miniature scene · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 206 prompt.
 
-- **What it looks like:** The subject is condensed into one small, compact papercraft scene, built from layers of cut, stacked and collaged paper into a shallow relief that keeps paper fibre, cut edges, a little paper thickness and soft shadows. Only a few clear forms remain, without complex perspective. Colours are light, low-saturation paper tones such as pale sky blue, powder blue, off-white, cream, warm grey, misty green, sage, light khaki and pale wood, with one or two colours from the photo as accents, such as coral red or brick orange. The scene stays small, with wide whitespace around it and a few thin, airy words.
-- **Keywords:** Layered papercraft · Shallow relief · Soft paper colours · Miniature scene · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

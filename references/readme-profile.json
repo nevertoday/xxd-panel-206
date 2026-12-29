@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 206｜Soft-colour Layered Papercraft Vignette: condenses a photo's subject into one small, compact papercraft scene built from layers of cut, stacked and collaged paper — shallow relief with visible paper fibre, cut edges, slight paper thickness and soft shadows — using only a few clear forms and no complex perspective. Colours are light, low-saturation paper tones (pale sky blue, powder blue, off-white, cream, warm grey, misty green, sage, light khaki, pale wood) with one or two accents from the photo such as coral red or brick orange. The scene stays small in wide deliberate whitespace, with a few thin, airy words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-206 or asks for layered papercraft, paper-cut collage or paper-relief miniature scenes from a photo.",
+  "skill_description": "XXD Panel 206｜Pale Blue Papercut · Shallow Card Relief · Travel Album Cover: condenses a photo's subject into one small, compact papercraft scene built from layers of cut, stacked and collaged paper — shallow relief with visible paper fibre, cut edges, slight paper thickness and soft shadows — using only a few clear forms and no complex perspective. Colours are light, low-saturation paper tones (pale sky blue, powder blue, off-white, cream, warm grey, misty green, sage, light khaki, pale wood) with one or two accents from the photo such as coral red or brick orange. The scene stays small in wide deliberate whitespace, with a few thin, airy words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-206 or asks for layered papercraft, paper-cut collage or paper-relief miniature scenes from a photo. Formerly Soft-colour Layered Papercraft Vignette.",
   "short_description": "浅蓝剪纸景·卡纸浅浮雕·旅行影集封面：把照片主体做成一层层纸片叠成的浅浮雕小景，柔和纸色，大片留白",
   "zh-CN": {
     "name": "浅蓝剪纸景·卡纸浅浮雕·旅行影集封面",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Soft-colour Layered Papercraft Vignette",
+    "name": "Pale Blue Papercut · Shallow Card Relief · Travel Album Cover",
+    "old_name": "Soft-colour Layered Papercraft Vignette",
+    "open": "A full scene recedes into a broad field of warm ivory paper, shrinking into a little paper landscape with shadows. The mountains, sea and people are cut into shapes, floating above the paper in layers.",
+    "points": [
+      {
+        "title": "White flowers, thicker than the distant island",
+        "text": "In the seaside daisies picture, the white flowers in the foreground are layered into large, thick forms, while the distant island is cut from a single thin piece. With that much distance between near and far, even a palm-sized scrap of paper can suggest the depth of the whole sea.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "A little paper fish swimming beyond the round edge",
+        "text": "In the picture of the dolphin wearing headphones, the waves and seaweed have no ink outlines; faint shadows along the cut edges define their shapes. Layers of sea fill the curved shape, while outside it there are just a few loose lines of type. That open space keeps the thick layers inside from feeling crowded, and lets the little fish swim beyond the frame.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "When you write the prompt, decide on “shallow card relief” first. Describe the paper fibres, cut edges and faint shadows, then shrink the scene to a small area and leave space all around it. It works for a street-corner bakery too: build a little layered scene with an awning and a croissant, and it still feels three-dimensional.",
+    "trick_prompt": "Warm ivory textured paper background, subject as a small-scale, multilayered shallow card relief, with paper fibres, crisp cut edges and soft, faint shadows, soft, light colours with low saturation, generous negative space, a few small lines of type.",
+    "when": "Photos with clear foreground and background and fresh, clean colours: a seaside cottage, a train crossing the sea, or friends running on a grassy slope.",
     "tagline": "Builds a photo's subject as a small layered-paper relief scene in soft paper colours.",
     "look": "The subject is condensed into one small, compact papercraft scene, built from layers of cut, stacked and collaged paper into a shallow relief that keeps paper fibre, cut edges, a little paper thickness and soft shadows. Only a few clear forms remain, without complex perspective. Colours are light, low-saturation paper tones such as pale sky blue, powder blue, off-white, cream, warm grey, misty green, sage, light khaki and pale wood, with one or two colours from the photo as accents, such as coral red or brick orange. The scene stays small, with wide whitespace around it and a few thin, airy words.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "淡色の積層ペーパークラフト小景",
-    "tagline": "写真の主役を重ねた紙でできた浅いレリーフの小景にし、柔らかな紙の色と広い余白で仕上げます。",
+    "name": "水色の切り紙風景・厚紙レリーフ・旅アルバムの表紙",
+    "old_name": "淡色の積層ペーパークラフト小景",
+    "open": "画面いっぱいに広がる実景が、広い生成り色の紙の中で小さくまとまり、影のある色紙の風景になっています。山も海も人物も切り抜かれ、何層にも重なって紙の上に浮かんでいます。",
+    "points": [
+      {
+        "title": "白い花は遠くの島より厚く",
+        "text": "海辺の白いデイジーの絵では、手前の白い花が大きく、厚く重なり、遠くの島は薄い小さな切り紙になっています。遠近の差をここまで大きくすると、手のひらほどの紙片にも、海全体の奥行きが生まれます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "丸い縁から泳ぎ出す紙の小魚",
+        "text": "ヘッドホンをつけたイルカの絵では、波や海藻に墨の輪郭線を描かず、切り口の浅い影で形を見せています。丸いカーブの中には海水が幾重にも重なり、外側には文字が数行、ゆったり並んでいます。外側に大きな余白があるので、丸の中に層を厚く重ねても窮屈にならず、小魚も枠の外へ泳ぎ出せます。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "プロンプトを書くときは、まず「厚紙レリーフ」と決め、紙の繊維、切り口、浅い影まで書き込みます。次に風景を小さな一角にまとめ、四方に余白を残します。街角のパン屋にも応用できます。雨よけのひさしとクロワッサンを重ねて小さな風景にすれば、同じように立体感が出ます。",
+    "trick_prompt": "生成り色の質感のある紙の背景。主役は小さな多層の厚紙レリーフにし、紙の繊維、はっきりした切り口、浅い影をつける。彩度を抑えた明るく柔らかな色調。広い余白。細い文字を少し添える。",
+    "when": "手前と奥の層がはっきりしていて、色もすっきりした写真に向いています。海辺の小屋、海を渡る列車、草の斜面を走る友人たちなどです。",
+    "tagline": "写真の主役を、紙片を幾重にも重ねた浅いレリーフの小景に仕立てます。柔らかな紙の色と広い余白を使います。",
     "look": "主役を小さくまとまった紙工作の主景に凝縮します。切って、重ねて、貼り合わせた紙を何層にも組み、紙の繊維、切り口、わずかな紙の厚み、柔らかな影が残る浅いレリーフにします。形ははっきりしたものを少しだけ残し、複雑な遠近は使いません。色は明度が高く彩度の低い紙の色で、淡い空色、粉っぽい青、生成り、クリーム白、温かなグレー、霧のような緑、セージグリーン、淡いカーキ、淡い木の色などです。写真の色を一、二色選んで差し色にし、コーラルレッドやレンガのような橙を使うこともあります。主役は小さめで、周りに大きな余白をとり、細く間隔の広い文字を数語添えます。",
     "traits": [
-      "積層ペーパークラフト",
+      "層を重ねた切り紙",
       "浅いレリーフ",
       "柔らかな紙の色",
-      "ミニチュアの小景",
+      "小さな風景",
       "広い余白"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "부드러운 색의 겹종이 미니 풍경",
-    "tagline": "사진의 주인공을 겹겹이 쌓은 종이로 만든 얕은 부조 풍경으로 만들고, 부드러운 종이색과 넓은 여백으로 마무리합니다.",
+    "name": "연파랑 종이 풍경 · 카드지 얕은 부조 · 여행 앨범 표지",
+    "old_name": "부드러운 색의 겹종이 미니 풍경",
+    "open": "실제 풍경이 넓은 미색 종이 속으로 물러나, 그림자가 드리운 색종이 풍경으로 작아졌어요. 산과 바다, 인물까지 종이 조각으로 오려 층층이 겹쳐 놓았어요.",
+    "points": [
+      {
+        "title": "흰 꽃이 먼 섬보다 두툼해요",
+        "text": "바닷가 흰 데이지가 있는 그림은 앞쪽 꽃을 크고 두툼하게 겹쳐 놓고, 먼 섬은 얇은 조각 하나로 오렸어요. 앞뒤 차이를 이렇게 크게 벌려 놓으니 손바닥만 한 종이 조각에서도 바다 전체의 깊이가 느껴져요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "둥근 테두리 밖으로 헤엄치는 종이 물고기",
+        "text": "헤드폰을 쓴 돌고래 그림은 파도와 해초에 먹선을 두르지 않고, 잘린 가장자리의 옅은 그림자로 윤곽을 살렸어요. 둥근 곡선 안에는 바닷물이 겹겹이 차 있고, 바깥에는 글 몇 줄만 느슨하게 놓여 있어요. 바깥 여백이 넉넉해서 안쪽을 두껍게 겹쳐도 답답하지 않고, 작은 물고기도 테두리 밖으로 헤엄쳐 나와요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "프롬프트를 쓸 때 먼저 '카드지 얕은 부조'를 정하고, 종이 섬유와 잘린 가장자리, 얕은 그림자를 함께 적어 주세요. 그런 다음 풍경을 작게 줄이고 사방에 여백을 남기면 돼요. 이 기법은 길모퉁이 빵집을 그릴 때도 쓸 수 있어요. 차양과 크루아상을 작은 풍경처럼 겹치면 입체감이 살아나요.",
+    "trick_prompt": "미색 질감 종이 바탕, 주인공을 작은 규모의 여러 겹 카드지 얕은 부조로 표현, 종이 섬유와 선명한 절단면, 옅은 그림자, 채도는 낮고 명도는 높은 부드러운 색조, 넓은 여백, 작은 글씨를 조금",
+    "when": "앞뒤 층이 또렷하고 색도 산뜻한 사진: 바닷가 집, 바다를 건너는 기차, 또는 풀 언덕에서 달리는 친구들.",
+    "tagline": "사진 속 주제를 부드러운 종이색과 넓은 여백을 살려, 종이를 여러 겹 쌓은 작은 얕은 부조 풍경으로 표현해요.",
     "look": "주인공을 작고 집중된 종이 공예 주경으로 압축합니다. 자르고 쌓고 붙인 종이를 여러 겹 엮어 얕은 부조처럼 만들며, 종이 섬유, 잘린 가장자리, 약간의 종이 두께, 부드러운 그림자를 남깁니다. 형태는 분명한 것 몇 개만 남기고 복잡한 원근은 쓰지 않습니다. 색은 명도가 높고 채도가 낮은 종이색으로 연한 하늘색, 파우더 블루, 미색, 크림색, 따뜻한 회색, 안개 초록, 세이지 그린, 연한 카키, 옅은 나무색 같은 색이며, 사진에서 한두 가지 색을 골라 포인트로 씁니다. 코랄 레드나 벽돌빛 주황 같은 색입니다. 주인공은 작게, 둘레에는 넓은 여백과 가늘고 성긴 글자 몇 개를 둡니다.",
     "traits": [
-      "겹종이 공예",
+      "겹겹이 쌓은 종이 조각",
       "얕은 부조",
       "부드러운 종이색",
-      "미니어처 풍경",
+      "작은 풍경",
       "넓은 여백"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مشهد ورقي طبقي بألوان ناعمة",
-    "tagline": "يبني عنصر الصورة مشهداً صغيراً بنقش بارز خفيف من طبقات الورق، بألوان ورقية ناعمة وفراغ واسع.",
+    "name": "مشهد ورقي أزرق فاتح · نقش بارز بورق مقوّى · غلاف ألبوم سفر",
+    "old_name": "مشهد ورقي طبقي بألوان ناعمة",
+    "open": "ينحسر المشهد الواقعي كله داخل مساحة واسعة من الورق بلون العاج، ويتقلّص إلى منظر من قصاصات ملوّنة تلقي ظلالاً. قُصّت الجبال والبحر والشخصيات من الورق، ثم تراكبت طبقاتها وبرزت برفق عن سطحه.",
+    "points": [
+      {
+        "title": "أزهار بيضاء أسمك من الجزيرة البعيدة",
+        "text": "في صورة أزهار الأقحوان البيضاء على الشاطئ، تتراكم أزهار المقدمة كبيرة وسميكة، بينما قُصّت الجزيرة البعيدة إلى قطعة رقيقة صغيرة. هذا التباعد الواضح بين القريب والبعيد يمنح قصاصة ورقية بحجم الكف عمق البحر كله.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "سمكة ورقية تسبح خارج الحافة الدائرية",
+        "text": "في صورة الدلفين ذي السماعات، لا تُرسم الأمواج والأعشاب البحرية بخطوط حبر؛ بل تكشف ملامحها حواف القص وظلالها الخفيفة. تتراكب طبقات البحر داخل الدائرة، ولا تصطف خارجها إلا بضعة أسطر متباعدة. يترك الفراغ الواسع حول القوس مساحةً لتتراكم الطبقات داخله من دون ازدحام، ولتسبح السمكة الصغيرة خارج الإطار.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "عند كتابة الموجّه، حدّد أولاً أسلوب النقش البارز من الورق المقوّى، واكتب عن ألياف الورق وحواف القص والظلال الخفيفة، ثم صغّر المشهد واترك فراغاً من كل الجهات. وينجح ذلك أيضاً مع مخبز عند ناصية شارع: رتّب المظلّة والكرواسون في منظر صغير، وسيبدو بارزاً بالطريقة نفسها.",
+    "trick_prompt": "خلفية من ورق عاجي ذي ملمس، ومشهد رئيسي صغير الحجم من نقش بارز متعدد الطبقات من الورق المقوّى، مع ألياف الورق وحواف قص واضحة وظلال خفيفة، وألوان ناعمة عالية الإضاءة ومنخفضة التشبع، ومساحة بيضاء واسعة، مع كلمات قليلة بخط صغير ودقيق.",
+    "when": "صور ذات طبقات أمامية وخلفية واضحة وألوان منعشة: كوخ على الشاطئ، أو قطار يعبر البحر، أو أصدقاء يركضون على منحدر عشبي.",
+    "tagline": "يحوّل موضوع الصورة إلى مشهد صغير من طبقات ورقية بارزة، بألوان ورق ناعمة ومساحة بيضاء واسعة.",
     "look": "يُكثَّف العنصر في مشهد ورقي صغير متماسك، مبني من طبقات ورق مقصوصة ومكدسة وملصقة في نقش بارز خفيف يحتفظ بألياف الورق وحواف القص وشيء من سماكة الورق وظلال ناعمة. لا يبقى إلا عدد قليل من الأشكال الواضحة، من دون منظور معقد. الألوان درجات ورقية فاتحة قليلة التشبع، مثل الأزرق السماوي الفاتح والأزرق البودري والأبيض المائل إلى الكريمي والكريمي والرمادي الدافئ والأخضر الضبابي وأخضر المريمية والكاكي الفاتح ولون الخشب الباهت، مع لون أو لونين من الصورة لمسةً مميزة، مثل الأحمر المرجاني أو البرتقالي الطوبي. يبقى المشهد صغيراً، مع فراغ واسع حوله وكلمات قليلة رفيعة متباعدة.",
     "traits": [
-      "ورق طبقي",
-      "نقش بارز خفيف",
-      "ألوان ورقية ناعمة",
-      "مشهد مصغر",
-      "فراغ واسع"
+      "نقش ورقي متعدد الطبقات",
+      "نقش بارز ضحل",
+      "ألوان ورق ناعمة",
+      "مشهد مصغّر",
+      "مساحة بيضاء واسعة"
     ],
     "good": [
       "مناظر ومبانٍ واضحة الأشكال والطبقات: جبال وكوخ، منارة على البحر، جسر",
